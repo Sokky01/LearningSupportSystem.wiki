@@ -23,7 +23,21 @@
 2.****「VPC and more」****を選択。
 
 * * Resources to create で VPC and more を選ぶことで、サブネット・ルートテーブル・ゲートウェイが自動作成されます。
+
+nameを入力
+
+IPv4 CIDR block
+10.1.0.0/16
+
 3. ****Customize subnets CIDR blocks****: パブリックとプライベートのIP範囲を設定。
+
+10.1.10.0/24
+
+10.1.30.0/24
+
+10.1.20.0/24
+
+10.1.40.0/24
 
 4. ****NAT gateways****: 「In 1 AZ」を選択。
 
